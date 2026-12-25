@@ -1,3 +1,7 @@
+# THIS PROJECT IS NO LONGER UNDER DEVELOPMENT
+
+Thank you Mario! But our [voxel engine](https://github.com/StoneTrench/CovarexEngine) is in another repository!
+
 # VoxelEngine
 A voxel engine with a wip multiplayer system. Currently in version Alpha 0.1.
 
