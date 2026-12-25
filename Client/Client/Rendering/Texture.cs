@@ -27,7 +27,7 @@ namespace VoxelEngine.Client.Rendering {
 
 			string PixelFormatName = image.PixelFormat.ToString();
 			fixed (byte* ptr = &fileData[0]) {
-				if (PixelFormatName.EndsWith("Argb"))
+				if (PixelFormatName.EndsWith("Argb") || PixelFormatName.EndsWith("8bppIndexed"))
 					glTexImage2D(GL_TEXTURE_2D, 0, GL_SRGB_ALPHA, image.Width, image.Height, 0, GL_BGRA, GL_UNSIGNED_BYTE, ptr);
 				else if (PixelFormatName.EndsWith("Rgb"))
 					glTexImage2D(GL_TEXTURE_2D, 0, GL_SRGB, image.Width, image.Height, 0, GL_BGR, GL_UNSIGNED_BYTE, ptr);

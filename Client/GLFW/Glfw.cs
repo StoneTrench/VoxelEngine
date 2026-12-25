@@ -24,9 +24,9 @@ namespace GLFW
 #if Windows
         public const string LIBRARY = "glfw3";
 #elif OSX
-        public const string LIBRARY = "libglfw.3"; // mac
+        public const string LIBRARY = "libglfw.3"; // Mac
 #else
-        public const string LIBRARY = "glfw3";
+        public const string LIBRARY = "libglfw.so.3"; // Linux - Ubuntu at least
 #endif
 
         private static readonly ErrorCallback errorCallback = GlfwError;
